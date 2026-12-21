@@ -2,7 +2,7 @@
 
 ## Current target
 
-Build and test the Family edition only. The Family edition is for private family use and has no payments, subscriptions, unlocks or timed access reminders.
+Build and test the Family edition only. The Family edition is for private family use and has no purchases, subscriptions, unlocks or timed access reminders.
 
 Keep the existing app identity and deep-link scheme when building the Family APK. The current Family package has already been built and tested on an Android phone.
 
@@ -16,4 +16,4 @@ Keep the existing app identity and deep-link scheme when building the Family APK
 6. Archive the final package privately as `Shopwithezz Family.zip`.
 7. Update the current Family master after each completed milestone.
 
-Do not add payment or subscription instructions to the Family app files.
+Do not add payment instructions to the Family app files.
