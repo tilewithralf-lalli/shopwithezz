@@ -58,7 +58,6 @@ dist/
 
 # Archives and install/build files are published separately
 *.apk
-*.aab
 *.zip
 *.jar
 *.pdf
