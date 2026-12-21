@@ -7,7 +7,7 @@ ShopWithEzz Family is the private family shopping-list app. It is for testing an
 ## Current Family build
 
 - Family edition only.
-- No payments, subscriptions, unlocks, restore-purchase controls or timed access reminders.
+- No purchases, subscriptions, unlocks or timed access reminders.
 - Keep shopping lists, spending, scanning, photo import, favourites, pantry information and Help working.
 - The small shopping introduction is part of the first-use walkthrough.
 
@@ -26,7 +26,7 @@ ShopWithEzz Family is the private family shopping-list app. It is for testing an
 
 ## Distribution rule
 
-Distribute the signed Family APK directly for private family use. Do not add billing or payment instructions to Family app files.
+Distribute the signed Family APK directly for private family use. Do not add payment instructions to Family app files.
 
 ## Build and test order
 
