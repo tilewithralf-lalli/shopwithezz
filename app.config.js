@@ -15,12 +15,12 @@ const editions = {
     scheme: "shopwithezz-trial",
     edition: "trial"
   },
-  family: {
-    name: "ShopWithEzz Family",
+  google: {
+    name: "ShopWithEzz",
     androidPackage: "com.lalli61.shopwithezz",
     iosBundleIdentifier: "com.lalli61.shopwithezz",
     scheme: "shopwithezz",
-    edition: "family"
+    edition: "google"
   }
 };
 
