@@ -1,7 +1,15 @@
-# ShopWithEzz Family project files
+# ShopWithEzz files
 
-- `SHOPWITHEZZ_CURRENT_MASTER.md` is the current Family-edition guide.
-- `SHOPWITHEZZ_RELEASE_CHECKLIST.html` is the Family APK test checklist.
-- Build and test steps are in `../IMPORTANT FILES MUST FOLLOW/SHOPWITHEZZ_BUILD_HANDOFF.md`.
+Use these files in this order:
 
-The signed Family APK is distributed directly for private family use.
+1. **SHOPWITHEZZ_CURRENT_MASTER.md** — the current app status and plan.
+2. **SHOPWITHEZZ_RELEASE_CHECKLIST.html** — the tappable app and release checklist.
+3. **SHOPWITHEZZ_GOOGLE_PLAY_HANDOVER.md** — only the Google Play release record.
+
+Supporting file:
+
+- **GOOGLE_PLAY_UPLOAD_KEY_RESET.md** — signing-key history and recovery notes.
+
+The Android source remains in `C:\SWE2`; do not move the `app`, `android`,
+`assets`, `constants`, `contexts` or `lib` folders into this documentation
+folder because that would break the build project.
