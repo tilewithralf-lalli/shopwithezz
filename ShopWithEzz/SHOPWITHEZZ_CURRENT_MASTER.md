@@ -1,46 +1,92 @@
-# ShopWithEzz — Current Family Master
+# ShopWithEzz — Current Master Plan
 
-## Purpose
+**Last updated:** 27 September 2026  
+**Project:** `C:\SWE2`  
+**Package:** `com.lalli61.shopwithezz`
 
-ShopWithEzz Family is the private family shopping-list app. It is for testing and direct family use.
+## Use this file first
 
-## Current Family build
+This is the short, current working plan. Use the HTML checklist for testing
+and `SHOPWITHEZZ_GOOGLE_PLAY_HANDOVER.md` only for Play Console work. Older
+master documents in this folder are historical reference, not active steps.
 
-- Family edition only.
-- No purchases, subscriptions, unlocks or timed access reminders.
-- Keep shopping lists, spending, scanning, photo import, favourites, pantry information and Help working.
-- The small shopping introduction is part of the first-use walkthrough.
+## App purpose
 
-## Completed and tested changes
+ShopWithEzz manages shopping lists, items, prices and quantities. It supports
+typing, voice, barcode and photo/import entry, actual item amounts, shopping-
+list totals, spending and budget alerts, pantry, recipes and help.
 
-- The quick-add row has an item box and a rectangular $ button beside it.
-- Tapping $ opens the same full Add/Edit Item screen used elsewhere, so the user can enter price, quantity and category before saving.
-- A new item opens the editor with its name. An existing item opens its saved item for editing.
-- The quick-add text clears after opening the editor.
-- The $ button works with one tap while the keyboard is open.
-- Button order is $, +, then microphone.
-- The Help screen explains the $ button in bold wording.
-- The first-use shopping illustration is included in the Family walkthrough.
-- The Family APK was built successfully and tested on the Android phone.
-- The final Family package is archived privately as `Shopwithezz Family.zip`.
+## Current app behaviour
 
-## Distribution rule
+- Photo Item and Import Photo open the normal editable item screen before save.
+- The edit screen shows the item amount and shopping-list total.
+- Quantity changes recalculate the item amount and list total.
+- Manual prices accept decimal values and cents such as `.98`, `0.98` and
+  `98c`.
+- Keyboard handling keeps name and price fields usable.
+- Scan Barcode is not shown as an edit-screen control.
+- The over-budget money-rain alert remains on the main shopping screen.
+- The walkthrough has Skip, Next and Done and can be reopened from How to Use.
+- Customer wording uses yearly access wording and avoids the word “trial”.
+- Handwritten OCR for `0.98` and `98c` remains deferred and is not part of this
+  release.
 
-Distribute the signed Family APK directly for private family use. Do not add payment instructions to Family app files.
+## Locked Google Play identity
 
-## Build and test order
+- Existing ShopWithEzz Play listing and Closed testing — Alpha track.
+- Package: `com.lalli61.shopwithezz`.
+- Do not create a new Play app or reuse a version code.
+- Current update: version `1.1.0`, version code `13`.
+- The version-13 AAB was uploaded and submitted for Play review.
 
-1. Make a safety copy before changing app code.
-2. Test the change on the connected phone first.
-3. Confirm the complete app still works, including saving, editing, voice input and navigation.
-4. Build the Family APK only after the phone test passes.
-5. Install and test the built APK on the phone.
-6. Archive the final package privately.
-7. Update this master file after each completed milestone.
+## Current files
 
-## Working rules
+- Source project: `C:\SWE2`
+- AAB: `C:\SWE2\android\app\build\outputs\bundle\release\app-release.aab`
+- Release checklist: `SHOPWITHEZZ_RELEASE_CHECKLIST.html`
+- Google handover: `SHOPWITHEZZ_GOOGLE_PLAY_HANDOVER.md`
 
-- Change only the requested feature.
-- Do not remove working features during an update.
-- Do not reuse instructions from another app.
-- Keep this file as the single current ShopWithEzz Family guide. Older versions are archives only.
+## Complete
+
+- App fixes completed and checked on the phone.
+- Version 13 built successfully.
+- Package, version and upload certificate checked.
+- AAB uploaded to the existing Closed testing — Alpha release.
+- Play changes saved and submitted for review.
+- GitHub source and project documents updated.
+
+## Remaining
+
+1. Wait for Play review to finish.
+2. Confirm version 13 becomes available to testers.
+3. Have testers install/open it and record feedback.
+4. Keep qualifying testers continuously opted in for the required period.
+5. Request production access only after the testing requirement is complete.
+
+## Yearly access wording
+
+ShopWithEzz is a yearly purchase. All features are available for 31 days after
+installation. After that, one year of full access can be purchased in Settings
+for A$34.99, about 10 cents per day. The purchase includes app updates during
+that paid year. Access continues until the paid year ends, and another year
+can be purchased whenever needed. There is no automatic renewal.
+
+## Future work
+
+Compare My List, live supermarket price comparison and handwritten price OCR
+are future work and are not part of this release.
+
+## Future update process
+
+1. Test the current source on the phone.
+2. Check the next unused Play version code.
+3. Verify the approved upload-key certificate.
+4. Build and verify a fresh AAB from `C:\SWE2`.
+5. Upload it to the existing Closed testing — Alpha track.
+6. Confirm Play processing and tester availability.
+
+---
+
+**Document:** ShopWithEzz Current Master Plan  
+**Version:** 2.0  
+**Owner:** Team LALLI61
